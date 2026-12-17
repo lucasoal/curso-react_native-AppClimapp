@@ -4,10 +4,7 @@
 
 *My first and simple project developed and focused for mobile. Study about APIs, Frameworks and new languages.*
 
-<img src="media/ptrsc(1).jpeg" width="20%"> <img src="media/ptrsc(2).jpeg" width="20%">
-<img src="media/ptrsc(3).jpeg" width="20%"> <img src="media/ptrsc(4).jpeg" width="20%">
-<img src="media/ptrsc(5).jpeg" width="20%"> <img src="media/ptrsc(6).jpeg" width="20%">
-<img src="media/ptrsc(7).jpeg" width="20%"> <img src="media/view(2).gif" width="20%">
+<img src="media/banner.png" width="78.5%"> <img src="media/view(2).gif" width="21%">
 
 
 ## About the project
