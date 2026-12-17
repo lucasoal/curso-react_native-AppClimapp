@@ -4,7 +4,7 @@
 
 *My first and simple project developed and focused for mobile. Study about APIs, Frameworks and new languages.*
 
-<img src="media/banner.png" width="78.5%"> <img src="media/view(2).gif" width="21%">
+<img src="media/banner.png" width="70%"> <img src="media/view(2).gif" width="18.5%">
 
 
 ## About the project
